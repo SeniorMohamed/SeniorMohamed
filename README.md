@@ -47,8 +47,8 @@
 Intelligence &amp; investigation platform — entities, evidence, events, link analysis
 </td>
 <td width="50%" valign="top">
-<img src="assets/mao-logo.webp" width="90" alt="MAO"><br>
-<b>MAO</b><br>
+<a href="https://github.com/SeniorMohamed/MAO"><img src="assets/mao-logo.webp" width="90" alt="MAO"></a><br>
+<b><a href="https://github.com/SeniorMohamed/MAO">MAO</a></b><br>
 Multi-Agent Orchestration — Hermes, ZeroClaw, QwenPaw, Codex, Claude Code, OpenClaw, Orca, DeerFlow, CrewAI
 </td>
 </tr>
